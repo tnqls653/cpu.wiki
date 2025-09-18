@@ -1,1 +1,3 @@
-Welcome to the cpu wiki!
+* [[cpu란 무엇인가?]]
+
+* [[트랜지스터란 무엇인가?]] 
