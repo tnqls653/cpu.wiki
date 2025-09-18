@@ -7,21 +7,23 @@ CPU = 컴퓨터의 두뇌.
 
 **<구성>**
 
-- **ALU (Arithmetic Logic Unit, 산술논리장치)**
+* ALU (Arithmetic Logic Unit, 산술논리장치)
+
 CPU의 계산 담당.
 
 덧셈, 뺄셈, 곱셈 같은 산술 연산 + AND, OR, XOR 같은 논리 연산 수행.
 
 결과를 레지스터에 저장하거나 메모리로 전달.
 
-- **제어장치 (CU, Control Unit)**
+* 제어장치 (CU, Control Unit)
+
 CPU가 명령어를 읽고 해석하도록 지시.
 
 ALU, 레지스터, 메모리 등 CPU 내부 장치를 제어.
 
 프로그램 카운터(PC), 명령어 레지스터(IR)와 협력.
 
-**레지스터 (Registers)**
+* 레지스터 (Registers)
 
 CPU 내부의 초고속 임시 저장소.
 
