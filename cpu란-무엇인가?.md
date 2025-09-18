@@ -1,4 +1,4 @@
-**CPU (Central Processing Unit)**<br>
+**CPU (Central Processing Unit)**
 
 CPU = 컴퓨터의 두뇌.
 
